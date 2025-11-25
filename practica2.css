@@ -1,0 +1,25 @@
+body {
+  font-family: "Georgia", "Times New Roman", serif;
+
+
+            text-align: center;
+            margin-top: 200px;
+            background-color: lightblue;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 28px;
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 30px;
+           background-color: lightblue;
+  color: black;
+  border: 2px solid black;
+  transition: 0.3s;
+        }
+        button:hover {
+            background-color: black;
+  color: white;
+        
